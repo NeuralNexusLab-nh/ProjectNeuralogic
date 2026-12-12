@@ -1,186 +1,160 @@
 # Project Neuralogic
 
-**Understanding consciousness and exploring the possibility of its continuity beyond biological limitations.**
+**Understanding consciousness and exploring its continuity beyond biological limitations.**
 
 English | [繁體中文](./README-zh.md)
 
-![Research Status](https://img.shields.io/badge/Research-Preliminary-orange)
-![Progress](https://img.shields.io/badge/Progress-P1-blue)
-![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-green)
+![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue)
+![Research](https://img.shields.io/badge/Research-Consciousness-purple)
 
 ## About
 
-Project Neuralogic is an independent, interdisciplinary research project initiated by NeuralNexusLab under NXLabTW.
+Project Neuralogic is an independent interdisciplinary research project initiated by NeuralNexusLab under NXLabTW.
 
-The project investigates the nature, formation, functionality, and continuity of subjective consciousness through theoretical reasoning, neuroscience, cognitive science, philosophy of mind, and computational research.
+The project investigates the nature, formation, functions, and continuity of subjective consciousness through neuroscience, cognitive science, philosophy of mind, theoretical reasoning, and computational research.
 
-Its central objective is to understand how physical systems generate thought, perception, understanding, and the awareness of their own existence.
+Its primary objective is to understand the mechanisms through which physical systems generate thought, perception, understanding, self-awareness, and subjective experience.
 
-The long-term objective is to investigate whether subjective consciousness can be reproduced, preserved, or transferred beyond its original biological substrate, potentially enabling first-person consciousness continuity and digital immortality.
-
-These objectives represent research questions rather than established scientific or technological achievements.
+The long-term objective is to investigate the possibility of reproducing, preserving, and transferring subjective consciousness across physical substrates, potentially enabling consciousness continuity beyond biological limitations.
 
 ## Research Scope
 
-- The nature and formation of subjective consciousness.
+- Nature and formation of subjective consciousness.
 - Neural causality and electrochemical activity.
 - Recursive information processing.
 - Free will and the formation of volition.
-- Motivation and the evolutionary functions of cognition.
-- Understanding and the feeling of understanding.
-- Internal representation and self-awareness.
+- Biological and evolutionary foundations of cognition.
+- Motivation and behavioral mechanisms.
+- Understanding and subjective awareness.
+- Internal representation and self-monitoring.
 - Memory and personal identity.
-- The temporal structure of consciousness.
-- Neural network integration and division.
+- Temporal structure and continuity of consciousness.
+- Neural network integration and separation.
 - Substrate independence of consciousness.
 - Whole-brain emulation.
-- Consciousness reproduction, transfer, and continuity.
+- Consciousness reproduction and transfer.
 - The theoretical possibility of digital immortality.
+
+## Research Objectives
+
+Project Neuralogic seeks to investigate the following fundamental questions:
+
+- What is subjective consciousness?
+- How and why does consciousness emerge?
+- What conditions are necessary for its existence?
+- How are thought, motivation, and volition generated?
+- Does consciousness depend on specific biological structures?
+- Can subjective consciousness remain continuous across changes in its physical substrate?
+- Can consciousness be reproduced or transferred while preserving the original first-person subject?
 
 ## Repository Structure
 
 ```text
-Neuralogic/
+.
 ├── LICENSE
 ├── README.md
 ├── README-zh.md
 ├── paper/
-│   └── p1-hypothesis.md
 └── paper-zh/
-    └── p1-hypothesis.md
 ```
 
 | Path | Description |
 |---|---|
-| `README.md` | English project documentation |
-| `README-zh.md` | Traditional Chinese project documentation |
-| `LICENSE` | Project licensing information |
 | `paper/` | English research papers |
 | `paper-zh/` | Traditional Chinese research papers |
+| `README.md` | English project documentation |
+| `README-zh.md` | Traditional Chinese project documentation |
+| `LICENSE` | Licensing information |
 
-Additional papers will be published as research progresses.
+## Reading Guide
 
-## How to Read This Repository
+### File Naming Convention
 
-Research papers follow the naming convention:
+All research papers follow the naming convention:
 
 ```text
 p[number]-[classification].md
 ```
 
-For example:
-
-```text
-p1-hypothesis.md
-p1-experiment.md
-p1-theory.md
-p1.1-hypothesis.md
-p1.1-experiment.md
-```
-
-### Research Progress
-
-The prefix `P` stands for **Progress**, representing a research stage rather than a conventional software version.
-
-| Identifier | Description |
+| Component | Description |
 |---|---|
-| P1 | Initial research framework |
-| P1.1 | A focused investigation extending P1 |
-| P1.x | Further investigations related to P1 |
-| P2 | A subsequent major research stage |
+| `p` | Progress |
+| `[number]` | Research progress identifier |
+| `[classification]` | Paper classification |
+| `.md` | Markdown document |
 
-Progress numbers organize related research documents. They do not indicate that a hypothesis has been proven.
+Documents sharing the same progress identifier are associated with the same research stage or subject.
 
-Negative results, failed experiments, and the rejection of previous hypotheses may also constitute scientific progress.
+English and Traditional Chinese editions use corresponding filenames.
 
 ### Paper Classifications
 
 | Classification | Filename suffix | Description |
 |---|---|---|
-| Hypothesis | `-hypothesis.md` | Proposed hypotheses, theoretical reasoning, thought experiments, and research predictions |
+| Hypothesis | `-hypothesis.md` | Research hypotheses, theoretical reasoning, thought experiments, and predictions |
 | Experiment | `-experiment.md` | Experimental methods, data, observations, results, and analysis |
-| Theory | `-theory.md` | Developed theoretical frameworks informed by available evidence and research findings |
+| Theory | `-theory.md` | Theoretical frameworks developed through reasoning and available scientific evidence |
 
-Documents sharing the same progress number belong to the same research stage.
+### Reading Order
 
-A theory document does not necessarily represent an established scientific theory. Its evidential status must be evaluated according to the research presented.
+Readers may follow the numerical order of research progress identifiers.
 
-English and Traditional Chinese editions share the same progress number and classification.
+Within each research stage, the recommended reading order is:
 
-## Research Index
+1. **Hypothesis** — Understand the research questions, proposed explanations, and predictions.
+2. **Experiment** — Examine the methods, evidence, results, and limitations.
+3. **Theory** — Review the resulting theoretical framework and its implications.
 
-| Progress | Research Paper | English | Traditional Chinese | Status |
-|---|---|---|---|---|
-| P1 | The Nature, Formation, and Continuity of Subjective Consciousness | [Read](./paper/p1-hypothesis.md) | [閱讀](./paper-zh/p1-hypothesis.md) | Preliminary manuscript |
-| P1.1 | Recursive Causal Inquiry (WHY) | — | — | In development |
+Not every research subject necessarily contains all three document classifications.
 
-P1 establishes the initial theoretical framework of Project Neuralogic.
-
-P1.1 investigates the causal origins of human thought, the formation of motivation and volition, the limits of introspection, and the possible evolutionary functions of consciousness.
-
-Readers are encouraged to begin with P1 before proceeding to subsequent investigations.
+The classification of a document does not independently establish the validity of its scientific claims.
 
 ## Research Methodology
 
-Project Neuralogic approaches research through:
+Project Neuralogic employs the following research methods:
 
-1. Identification of research questions.
-2. Development of theoretical hypotheses.
-3. Review of existing scientific literature.
-4. Definition of testable predictions and falsification criteria.
-5. Experimental design and computational analysis.
-6. Evaluation of supporting and contradictory evidence.
-7. Revision, refinement, or rejection of hypotheses.
+- Theoretical analysis and logical reasoning.
+- Scientific literature review.
+- Thought experiments.
+- Analysis of publicly available research data.
+- Computational modeling and simulation.
+- Experimental hypothesis testing.
+- Statistical analysis.
+- Comparison of competing explanations.
 
-The project distinguishes empirical evidence, computational simulations, theoretical deductions, and philosophical speculation.
+Research hypotheses are evaluated according to available evidence, reproducibility, logical consistency, and falsifiability.
 
-Its objective is not to prove predetermined conclusions, but to determine which explanations are supported by evidence.
+Empirical observations, computational results, theoretical deductions, and philosophical speculation are distinguished throughout the research.
 
-## Research Ethics
-
-Research prioritizes publicly available datasets, existing scientific literature, computational simulations, and ethically conducted studies.
-
-No hypothesis concerning consciousness may be used to justify harming living beings or violating individual autonomy.
-
-The absence of observable behavior, memory, knowledge, or communication abilities does not establish the absence of subjective experience.
-
-## AI-Assisted Research
-
-Artificial intelligence is used to assist with literature discovery, theoretical discussion, manuscript preparation, translation, programming, experimental design, computational analysis, and research documentation.
-
-The research questions, hypotheses, interpretations, and project direction are developed and evaluated by the researcher with AI assistance.
-
-AI-generated information and analyses remain subject to verification and may contain errors.
+Supporting and contradictory evidence are considered equally important.
 
 ## Scientific Status
 
-Project Neuralogic is an independent research initiative.
+Unless explicitly stated otherwise, research papers published in this repository have not undergone formal peer review.
 
-Unless explicitly stated otherwise, its manuscripts have not undergone formal peer review.
+Hypotheses and theoretical frameworks remain subject to verification, criticism, revision, and falsification.
 
-The project does not currently claim to have:
+The investigation of consciousness transfer, whole-brain emulation, and digital immortality does not constitute a claim that these objectives have been scientifically established or technologically achieved.
 
-- Established a complete scientific theory of consciousness.
-- Demonstrated the existence or absence of artificial consciousness.
-- Achieved first-person consciousness transfer.
-- Established a method of digital immortality.
+## Research Ethics
 
-All hypotheses remain open to criticism, verification, revision, and falsification.
+Project Neuralogic respects the life, welfare, dignity, and autonomy of individuals.
+
+Research must comply with applicable laws and ethical standards.
+
+Uncertainty regarding the existence or nature of subjective consciousness must not be used to justify harm to living beings.
 
 ## Contributions
 
-Constructive criticism, relevant scientific literature, alternative explanations, reproducibility reports, and research discussions are welcome through GitHub Issues.
-
-Disagreement supported by evidence is considered valuable to the development of the project.
+Scientific discussion, constructive criticism, relevant literature, alternative explanations, and reproducibility reports are welcome through GitHub Issues.
 
 ## Author and Organization
 
 | Field | Information |
 |---|---|
 | Project | Project Neuralogic |
-| Researcher | NeuralNexusLab |
+| Author | NeuralNexusLab |
 | Organization | NXLabTW |
-| Established | December 2026 |
 | Research Type | Independent Interdisciplinary Research |
 | Primary Field | Consciousness Studies |
 
@@ -188,11 +162,11 @@ Disagreement supported by evidence is considered valuable to the development of 
 
 Copyright © 2026 NXLabTW.
 
-Except where otherwise indicated, original research papers, documentation, and figures for which the rights holder has authority to grant a license are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+Except where otherwise indicated, original research papers, documentation, and figures are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0), to the extent that the rights holder has authority to grant such rights.
 
 Third-party materials and separately licensed software remain subject to their respective terms.
 
-See [LICENSE](./LICENSE) for licensing information.
+See [LICENSE](./LICENSE) for further information.
 
 ---
 
